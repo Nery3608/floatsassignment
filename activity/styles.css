@@ -1,0 +1,131 @@
+
+:root {
+    --bg: #0b1021;
+    --ink: #e9ecf1;
+    --muted: #9aa3b2;
+    --card: #142042;
+}
+
+
+body {
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: var(--ink);
+    background-color: var(--bg);
+    line-height: 1.55;
+}
+
+.col-left {
+    height: 250px;
+    display: flex;
+    border: 5px solid darkblue;
+    background: radial-gradient(circle, deepskyblue, darkgrey);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 16px auto;
+    color: #93ff7a;
+}
+
+.col-left img {
+    margin-top: 40px;
+
+}
+
+.col-middle {
+    height: 250px;
+    display: flex;
+    border: 5px solid darkseagreen;
+    background: radial-gradient(circle, cadetblue, darkgrey);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 16px auto;
+    color: #5dffc6;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px
+}
+
+.col-middle img {
+    width: 200px;
+    height: 100px;
+    margin: auto;
+
+
+}
+
+
+.col-right {
+    display: flex;
+    border: 5px solid darkred;
+    background: radial-gradient(circle, crimson, darkgrey);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 16px auto;
+    color: black;
+}
+
+.col-right img {
+    padding-top: 50px;
+    width: 250px;
+    height: 200px;
+
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 250px;
+    height: 250px;
+    padding-left: 850px !important;
+    padding-top: 50px;
+}
+
+header {
+    padding: 28px 0 9px;
+    border-bottom: 1px solid darkcyan;
+}
+
+header h1 {
+    margin: 0 0 6px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+
+.float {
+    margin: 4px 16px 8px 0;
+    border-radius: 8px;
+}
+
+.float-right {
+    width: 50px;
+    margin: 4px 0 0;
+    text-align: right;
+}
+
+.col {
+    border-radius: 4px;
+    padding: 16px;
+    margin: 16px auto;
+}
+
+.col-left {
+    float: left;
+}
+
+.col-middle {
+    float: left;
+
+}
+
+.col-right {
+    float: left;
+
+}
+
+.footer {
+    padding: 16px;
+    text-align: center;
+    color: black;
+}
